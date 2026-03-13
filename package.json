@@ -1,0 +1,26 @@
+{
+  "name": "@apitwitter/sdk",
+  "version": "1.0.0",
+  "description": "JavaScript/TypeScript SDK for the ApiTwitter REST API — Twitter/X data access",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["twitter", "api", "sdk", "x", "tweets", "social-media", "typescript"],
+  "author": "ApiTwitter <support@apitwitter.com>",
+  "license": "MIT",
+  "homepage": "https://apitwitter.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apitwitter/js-sdk"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
